@@ -14,7 +14,7 @@ https://mentionfox.com/mcp
 
 - Transport: streamable HTTP
 - Remote server: nothing to install or run locally. Point your AI client at the URL above.
-- Sign-in: OAuth. The first time your client connects, it opens a MentionFox sign-in page in your browser; approve it and you're connected. Clients that can't do OAuth can send a personal access key instead (create one at https://mentionfox.com/dashboard/mcp-token) as an `Authorization: Bearer <your key>` header.
+- Sign-in: OAuth. The first time your client connects, it opens a MentionFox sign-in page in your browser; approve it and you're connected. Clients that can't do OAuth can send a personal access key instead (create one at https://mentionfox.com/dashboard/mcp-token?utm_source=github&utm_medium=readme&utm_campaign=mentionfox-mcp) as an `Authorization: Bearer <your key>` header.
 
 Usage is tied to your MentionFox account, the same as using the dashboard.
 
@@ -139,4 +139,4 @@ The files in this repository (this README and `server.json`) are MIT licensed. S
 
 ---
 
-Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com/?utm_source=github&utm_medium=readme&utm_campaign=mentionfox-mcp), [GetFoxChat](https://getfoxchat.com/?utm_source=github&utm_medium=readme&utm_campaign=mentionfox-mcp) and [MentionFox](https://mentionfox.com/?utm_source=github&utm_medium=readme&utm_campaign=mentionfox-mcp). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
