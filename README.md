@@ -136,3 +136,7 @@ Tools spend credits from your MentionFox plan. Each tool's description tells you
 ## License
 
 The files in this repository (this README and `server.json`) are MIT licensed. See [LICENSE](LICENSE).
+
+---
+
+Part of the Fox family, made by one developer: [FoxAPIs](https://foxapis.com), [FoxPlug](https://foxplug.com), [GetFoxChat](https://getfoxchat.com) and [MentionFox](https://mentionfox.com). Every product is listed at https://github.com/OsakaSaul/OsakaSaul .
